@@ -21,7 +21,7 @@ An autonomous 4-stage multi-agent research pipeline built with LangChain, Groq, 
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/CyberDevam/multi-agent-researcher.git
    cd Multi-Ai-Agent
    ```
 
